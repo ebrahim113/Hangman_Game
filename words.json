@@ -1,0 +1,22 @@
+{
+  "fruits": ["apple", "banana", "mango", "strawberry", "grape", "orange", "watermelon", "pineapple", "peach", "cherry"],
+  "animals": ["lion", "tiger", "elephant", "dog", "cat", "monkey", "horse", "zebra", "giraffe", "rabbit"],
+  "colors": ["red", "blue", "green", "yellow", "purple", "black", "white", "orange", "pink", "brown"],
+  "countries": ["egypt", "france", "japan", "brazil", "canada", "italy", "india", "germany", "spain", "australia", "syria", "palestine", "yemen", "bahrain", "qatar"],
+  "sports": ["football", "basketball", "tennis", "swimming", "cricket", "golf", "boxing", "volleyball", "baseball", "cycling"],
+  "vehicles": ["car", "bike", "bus", "train", "airplane", "ship", "truck", "helicopter", "scooter", "submarine"],
+  "programming_languages": ["javascript", "python", "java", "c++", "php", "ruby", "c#", "swift", "go", "typescript", "scala", "fortran", "r", "mysql"],
+  "body_parts": ["head", "arm", "leg", "eye", "ear", "hand", "foot", "nose", "mouth", "shoulder"],
+  "clothes": ["shirt", "pants", "jacket", "shoes", "hat", "dress", "scarf", "socks", "gloves", "coat"],
+  "emotions": ["happy", "sad", "angry", "excited", "bored", "afraid", "surprised", "confused", "calm", "nervous"],
+  "foods": ["pizza", "burger", "pasta", "rice", "salad", "sandwich", "soup", "steak", "chicken", "fish"],
+  "jobs": ["doctor", "engineer", "teacher", "police", "nurse", "chef", "pilot", "farmer", "driver", "artist"],
+  "technology": ["computer", "smartphone", "internet", "robot", "database", "server", "laptop", "software", "ai", "cloud"],
+  "weather": ["sunny", "rainy", "cloudy", "stormy", "windy", "snowy", "foggy", "hot", "cold", "humid"],
+  "furniture": ["chair", "table", "sofa", "bed", "desk", "lamp", "mirror", "closet", "shelf", "carpet"],
+  "plants": ["rose", "tulip", "sunflower", "tree", "grass", "bamboo", "cactus", "lily", "fern", "orchid"],
+  "instruments": ["guitar", "piano", "violin", "drum", "flute", "trumpet", "saxophone", "harp", "cello", "clarinet"],
+  "tools": ["hammer", "screwdriver", "wrench", "saw", "drill", "pliers", "tape", "chisel", "level", "axe"],
+  "movies": ["Prestige", "Inception", "Parasite", "Interstellar", "Whiplash", "Memento", "Coco", "Up"],
+  "people": ["Albert Einstein", "Hitchcock", "Alexander", "Cleopatra", "Mahatma Ghandi"]
+}
